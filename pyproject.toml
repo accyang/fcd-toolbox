@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fcdtoolbox"
+version = "1.0.0"
+description = "Local and global functional connectivity density maps of resting-state fMRI"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Albert C. Yang" },
+]
+keywords = ["fMRI", "resting state", "functional connectivity density", "FCD", "degree centrality", "neuroimaging"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = ["numpy>=1.21"]
+
+[project.optional-dependencies]
+nifti = ["nibabel>=3.2"]
+
+[project.urls]
+Homepage = "https://precisionpsychiatry.org/tools/"
+Repository = "https://github.com/accyang/fcd-toolbox"
+
+[tool.setuptools.packages.find]
+where = ["python/src"]

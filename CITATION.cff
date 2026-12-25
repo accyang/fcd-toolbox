@@ -1,0 +1,70 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it together with the papers that
+  define the method (listed under references and in README.md).
+title: "FCD toolbox: local and global functional connectivity density for MATLAB and Python"
+abstract: >-
+  Local and global functional connectivity density maps of resting-state fMRI
+  data after Tomasi and Volkow, with MATLAB and Python implementations that
+  give the same results.
+type: software
+version: 1.0.0
+date-released: "2026-12-25"
+license: BSD-3-Clause
+url: "https://precisionpsychiatry.org/tools/"
+repository-code: "https://github.com/accyang/fcd-toolbox"
+authors:
+  - family-names: Yang
+    given-names: Albert C.
+    affiliation: >-
+      Laboratory of Precision Psychiatry, National Yang Ming Chiao Tung
+      University and Taipei Veterans General Hospital
+keywords:
+  - fMRI
+  - resting state
+  - functional connectivity density
+  - degree centrality
+  - neuroimaging
+references:
+  - type: article
+    title: "Functional connectivity density mapping"
+    authors:
+      - family-names: Tomasi
+        given-names: D.
+      - family-names: Volkow
+        given-names: N. D.
+    journal: "Proceedings of the National Academy of Sciences of the United States of America"
+    year: 2010
+    volume: 107
+    issue: 21
+    start: 9885
+    end: 9890
+    doi: 10.1073/pnas.1001414107
+  - type: article
+    title: "Functional connectivity hubs in the human brain"
+    authors:
+      - family-names: Tomasi
+        given-names: D.
+      - family-names: Volkow
+        given-names: N. D.
+    journal: "NeuroImage"
+    year: 2011
+    volume: 57
+    issue: 3
+    start: 908
+    end: 917
+    doi: 10.1016/j.neuroimage.2011.05.024
+  - type: article
+    title: "Aging and functional brain networks"
+    authors:
+      - family-names: Tomasi
+        given-names: D.
+      - family-names: Volkow
+        given-names: N. D.
+    journal: "Molecular Psychiatry"
+    year: 2012
+    volume: 17
+    issue: 5
+    start: 549
+    end: 558
+    doi: 10.1038/mp.2011.81
