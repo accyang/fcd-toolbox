@@ -6,6 +6,7 @@
 | Released | 25 December 2026 |
 | From | Laboratory of Precision Psychiatry, National Yang Ming Chiao Tung University and Taipei Veterans General Hospital — <https://precisionpsychiatry.org/> |
 | Source | <https://github.com/accyang/fcd-toolbox> |
+| Web page | <https://precisionpsychiatry.org/tools/functional-connectivity-density/> |
 | Licence | BSD 3-Clause ([LICENSE](LICENSE)) |
 | Cite as | See [How to cite](#how-to-cite) |
 
